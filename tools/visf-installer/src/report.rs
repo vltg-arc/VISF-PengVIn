@@ -589,7 +589,7 @@ fn logs(
 fn issue_url(summary: &str) -> String {
     let body = utf8_percent_encode(summary, NON_ALPHANUMERIC);
     format!(
-        "https://github.com/vltg-g/VISF-PengVIn/issues/new?template=bug_report.yml&title=%5BBug%5D%20VISF-PengVIn&body={body}&diagnostics={body}"
+        "https://github.com/vltg-arc/VISF-PengVIn/issues/new?template=bug_report.yml&title=%5BBug%5D%20VISF-PengVIn&body={body}&diagnostics={body}"
     )
 }
 
